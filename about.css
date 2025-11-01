@@ -1,0 +1,81 @@
+/* General Page Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;  /* Black background */
+    color: white;  /* White text for readability */
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Navbar */
+.navbar {
+    background: black;
+    padding: 10px 0; /* Matched home page */
+}
+
+.navbar-logo {
+    width: 50px; /* Matched home page */
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar-brand {
+    font-size: 2rem; /* Adjusted for consistency */
+    font-weight: bold;
+    color: #ffcc00 !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 1.4rem; /* Matched home page */
+    margin-right: 25px; /* Increased spacing */
+    transition: 0.3s;
+    padding: 5px 10px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffcc00 !important;
+}
+
+.btn-primary {
+    background-color: #ff7e5f;
+    border: none;
+    color: #000;
+}
+
+.btn-primary:hover {
+    background-color: #feb47b;
+}
+/* About Section */
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Center content vertically */
+    text-align: center;
+    padding: 20px;
+    margin-top: 80px; /* Prevent overlap with navbar */
+}
+
+.about-card {
+    background: rgba(255, 255, 255, 0.2); /* Slightly stronger background */
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    width: 60%;
+    max-width: 700px;
+    box-shadow: 0px 10px 30px rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(12px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-card {
+        width: 90%;
+    }
+}

@@ -1,0 +1,115 @@
+/* General Page Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;  /* Black background */
+    color: white;  /* White text for readability */
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Navbar */
+.navbar {
+    background: black;
+    padding: 10px 0; /* Matched home page */
+}
+
+.navbar-logo {
+    width: 50px; /* Matched home page */
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar-brand {
+    font-size: 2rem; /* Adjusted for consistency */
+    font-weight: bold;
+    color: #ffcc00 !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 1.4rem; /* Matched home page */
+    margin-right: 25px; /* Increased spacing */
+    transition: 0.3s;
+    padding: 5px 10px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffcc00 !important;
+}
+
+.btn-primary {
+    background-color: #ff7e5f;
+    border: none;
+    color: #000;
+}
+
+.btn-primary:hover {
+    background-color: #feb47b;
+}
+
+/* Services Section */
+.services-container {
+    text-align: center;
+    padding: 100px 20px;
+    
+}
+
+.services-container .text-center::after {
+    content: '';
+    display: block;
+    width: 100px; /* Increased width */
+    height: 5px;
+    background-color: #ff7e5f;
+    margin: 10px auto;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-decoration: #feb47b;
+}
+
+/* Service Cards */
+.service-card {
+    background: rgba(255, 255, 255, 0.1); /* Glassmorphism Effect */
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0px 10px 30px rgba(255, 255, 255, 0.2);
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 30px rgba(255, 255, 255, 0.4);
+}
+
+/* Service Images */
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.service-card h3 {
+    margin-top: 20px; /* Adds space below the image */
+}
+
+.service-card p {
+    margin-top: 10px; /* Adds space below heading */
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .service-card {
+        width: 90%;
+        margin: auto;
+    }
+}

@@ -1,0 +1,168 @@
+/* General Page Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;  /* Black background */
+    color: white;  /* White text for readability */
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background: black;
+    padding: 10px 0; /* Matched home page */
+}
+
+.navbar-logo {
+    width: 50px; /* Matched home page */
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar-brand {
+    font-size: 2rem; /* Adjusted for consistency */
+    font-weight: bold;
+    color: #ffcc00 !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 1.4rem; /* Matched home page */
+    margin-right: 25px; /* Increased spacing */
+    transition: 0.3s;
+    padding: 5px 10px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffcc00 !important;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: transparent;
+}
+
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 6rem; /* Increased to match home */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #ffcc00;
+    text-shadow: 3px 3px 10px rgba(255, 255, 255, 0.3);
+    animation: fadeIn 1s ease-in-out;
+}
+
+h2 {
+    font-size: 3rem; /* Matched home */
+    margin-bottom: 40px;
+    text-align: center;
+    color: white;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 100px; /* Increased width */
+    height: 5px;
+    background-color: #ff7e5f;
+    margin: 10px auto;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* About & Services Section */
+.page-container {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* Cards for About & Services */
+.page-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px; /* Matched home */
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0px 10px 30px rgba(255, 255, 255, 0.2);
+}
+
+.page-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 30px rgba(255, 255, 255, 0.4);
+}
+
+/* Page Images */
+.page-card img {
+    width: 100%;
+    height: 250px; /* Adjusted for consistency */
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.page-card h3 {
+    font-size: 2rem;
+    margin-top: 20px;
+}
+
+.page-card p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #ff7e5f;
+    border: none;
+    color: #000;
+    font-size: 1.3rem;
+    padding: 12px 25px; /* Matched home */
+    border-radius: 5px;
+    transition: 0.3s ease-in-out;
+    display: inline-block;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.btn-primary:hover {
+    background-color: #feb47b;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .page-card {
+        width: 90%;
+        margin: auto;
+    }
+
+    .navbar-brand {
+        font-size: 1.5rem; /* Adjusted for mobile */
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 1rem;
+        margin-right: 10px;
+    }
+
+    h1 {
+        font-size: 4rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+}
